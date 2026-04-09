@@ -1,0 +1,5 @@
+This method is described in [1] and [2].
+
+1. Author A, Title, 2023.
+2. Author B, Title, 2015.
+3. Author C, Title, 1999.
