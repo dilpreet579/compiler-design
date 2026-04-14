@@ -8,7 +8,7 @@ void yyerror(const char *s);
 %}
 
 %%
-P : '(' P ')'   { count++; }
+P : '(' P ')' P   { count++; }
   | /* empty */
   ;
 %%
@@ -25,3 +25,4 @@ void yyerror(const char *s) {
     printf("Unbalanced Parentheses\n");
     exit(0);
 }
+
