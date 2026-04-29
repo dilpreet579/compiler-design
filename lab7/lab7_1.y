@@ -25,4 +25,3 @@ void yyerror(const char *s) {
     printf("Unbalanced Parentheses\n");
     exit(0);
 }
-
